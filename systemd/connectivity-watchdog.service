@@ -1,0 +1,8 @@
+[Unit]
+Description=Connectivity watchdog — reboots if isolated too long
+After=network.target
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/bin/connectivity-watchdog.sh
+

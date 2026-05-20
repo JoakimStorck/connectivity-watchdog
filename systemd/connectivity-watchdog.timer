@@ -1,0 +1,11 @@
+[Unit]
+Description=Run connectivity watchdog every 5 minutes
+
+[Timer]
+OnBootSec=5min
+OnUnitActiveSec=5min
+Unit=connectivity-watchdog.service
+
+[Install]
+WantedBy=timers.target
+
