@@ -16,8 +16,8 @@ Om båda misslyckas startas en timer. Om isoleringen fortsätter i mer än 15 mi
 ## Installation
 
 ```bash
-git clone https://github.com//pop-os-watchdog.git
-cd pop-os-watchdog
+git clone https://github.com//connectivity-watchdog.git
+cd connectivity-watchdog
 ./install.sh
 ```
 
